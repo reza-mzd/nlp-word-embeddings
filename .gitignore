@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/AGENTS.md
+**/AGENTS.md
+**/HW?_Instructions.md
+**/artifacts/
+**/data/
+**/local/
+*.nbconvert.ipynb
