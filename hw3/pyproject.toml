@@ -1,0 +1,19 @@
+[project]
+name = "hw3"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "gensim>=4.4.0",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "nbconvert>=7.18.0",
+]
